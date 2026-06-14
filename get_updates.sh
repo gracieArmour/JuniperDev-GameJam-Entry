@@ -1,3 +1,0 @@
-echo Please wait a moment while I get updates from Github...
-git fetch origin
-echo Done!
